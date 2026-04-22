@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "tsrpc": "^3.4.21"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsrpc-cli": "^2.4.5"
+  },
+  "scripts": {
+    "dev": "tsrpc-cli dev",
+    "build": "tsrpc-cli build",
+    "doc": "tsrpc-cli doc",
+    "proto":"tsrpc-cli proto"
+  }
+}
